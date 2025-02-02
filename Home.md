@@ -1,1 +1,3 @@
-Welcome to the wiki wiki!
+# HOA Grove Management Documentation
+
+## Community Configuration
