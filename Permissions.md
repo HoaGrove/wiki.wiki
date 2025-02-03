@@ -1,5 +1,3 @@
-# Permissions
-
 HOA Grove offers several permissions for your community. Member permissions can be modified at their member profile.
 
 * Member
