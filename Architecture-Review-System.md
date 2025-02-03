@@ -19,3 +19,12 @@ Describe your general architecture review process here. No need to go into speci
 Your community will likely have various types of Arc requests with specific documentation and guidelines. You can upload specific documentation and guidelines per request type, as well as enforce image requirements.
 
 <img width="1006" alt="Screenshot 2025-02-03 at 6 41 20 PM" src="https://github.com/user-attachments/assets/cc43ada0-f138-4f7b-ad13-5a3828319973" />
+
+## Creating an Arc Request
+
+Once the settings are created, members with a property can generate an arc request.
+
+While creating the request, instructions and documentation for the specified category will be displayed for the user. They will be able to describe the request and attach supporting documentation.
+
+<img width="1472" alt="Screenshot 2025-02-03 at 6 47 37 PM" src="https://github.com/user-attachments/assets/11db0541-d6bc-4e2c-8728-a5112c41747c" />
+
