@@ -1,3 +1,5 @@
 # HOA Grove Management Documentation
 
-## Community Configuration
+Welcome to the HOA Grove community wiki. Here you'll find documentation covering the functionality of the HOA Grove platform.
+
+
