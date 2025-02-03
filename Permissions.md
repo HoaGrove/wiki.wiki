@@ -7,10 +7,32 @@ HOA Grove offers several permissions for your community.
 Members can access the community site once logged in. All items in the following left nav are accessible by members.
 ![member](https://github.com/user-attachments/assets/b75a0807-98a1-4f9c-b0b3-cb80eb42aa96)
 
+
+***
+
+
+
+***
+
+
 * Manager
 
 Managers can access the admin portion of the site, and modify the resources visible in the management left nav.
 ![manager](https://github.com/user-attachments/assets/a513e2c5-fd27-4993-8e6f-6ae5fddde693)
+
+
+* Arc Board
+
+Arc representatives are members with additional access to the arc review system. They cannot access any other backend functions.
+
+
+***
+
+
+* Violations Board
+
+Violation committee representatives are members with additional access to the violations system. They cannot access any other backend functions.
+
 
 * Admin
 
