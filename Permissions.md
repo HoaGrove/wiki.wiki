@@ -16,10 +16,11 @@ Members can access the community site once logged in. All items in the following
 Managers can access the admin portion of the site, and modify the resources visible in the management left nav.
 ![manager](https://github.com/user-attachments/assets/a513e2c5-fd27-4993-8e6f-6ae5fddde693)
 
+***
 
-* Arc Board
+* Arc committee
 
-Arc representatives are members with additional access to the arc review system. They cannot access any other backend functions.
+Arc committee members with additional access to the arc review system. They cannot access any other backend functions.
 
 
 ***
@@ -29,6 +30,7 @@ Arc representatives are members with additional access to the arc review system.
 
 Violation committee representatives are members with additional access to the violations system. They cannot access any other backend functions.
 
+***
 
 * Admin
 
