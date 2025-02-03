@@ -1,5 +1,3 @@
-# Community Search
-
 The following items are searchable to authenticated members via the search bar in the top nav:
 
 * Document names
