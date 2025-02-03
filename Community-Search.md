@@ -9,4 +9,4 @@ The following items are searchable to authenticated members via the search bar i
 * News
 * Events
 
-Admin documents and invoices belonging to another members will not be included in the search.
+Admin documents and invoices belonging to other members will not be included in the search.
