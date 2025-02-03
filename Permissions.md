@@ -11,10 +11,6 @@ Members can access the community site once logged in. All items in the following
 ***
 
 
-
-***
-
-
 * Manager
 
 Managers can access the admin portion of the site, and modify the resources visible in the management left nav.
