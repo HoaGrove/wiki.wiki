@@ -1,1 +1,1 @@
-asdasd
+The News feature allows management to reach the community by adding content to a central news feed. Members who have [enabled news notifications](https://github.com/HoaGrove/wiki/wiki/Member-Account-Managment) will receive an email when a new post is created, and posts will be visible on the main community page.
