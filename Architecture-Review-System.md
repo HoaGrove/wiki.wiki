@@ -41,6 +41,8 @@ Admin view:
 
 Once a request is created, a dialogue between the Arc rep and the member is possible. Arc rep comments will be anonymous to the member but visible to admins. The member can make comments and supporting documentation, and reviewers can make comments and change the status of the request. The member and reviewer will get notifications when a request is updated.
 
+<img width="650" alt="Screenshot 2025-02-03 at 7 02 57 PM" src="https://github.com/user-attachments/assets/d5da0c55-0f1e-4794-8650-42c603483420" />
+
 <img width="1471" alt="Screenshot 2025-02-03 at 6 57 59 PM" src="https://github.com/user-attachments/assets/4155328a-317d-40ce-bad7-660a7d0cce5f" />
 
 Once approved or denied, reviews can be archived by the arc committee. Arc reviews cannot be permanently deleted.
