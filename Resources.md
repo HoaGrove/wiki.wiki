@@ -7,12 +7,6 @@ Management can add links to the community homepage. These links are also searcha
 
 ***
 
-
-<img width="1287" alt="Screenshot 2025-02-05 at 8 10 37 PM" src="https://github.com/user-attachments/assets/c8021c7d-ffa5-4b72-92ca-931fd3f8cf3d" />
-
-
-***
-
 <img width="1293" alt="Screenshot 2025-02-05 at 8 11 12 PM" src="https://github.com/user-attachments/assets/42ca9b21-e524-4019-b25c-2093893aa4cc" />
 
 ## FAQs
