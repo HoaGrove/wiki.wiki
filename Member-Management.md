@@ -15,3 +15,7 @@ Copy the current link to your clipboard with the `Copy Invite Link` button. Inva
 Members can be invited individually by clicking `Add Member`. They can be assigned any role or assigned to a property. The member will receive an email to complete their registration.
 
 <img width="1298" alt="Screenshot 2025-02-05 at 8 32 40 PM" src="https://github.com/user-attachments/assets/5ab06c1a-430f-4b5d-a619-bef9a129dce2" />
+
+<img width="936" alt="Screenshot 2025-02-05 at 8 35 36 PM" src="https://github.com/user-attachments/assets/05e11ab8-19e1-4d48-ab63-7389a34a4406" />
+
+
