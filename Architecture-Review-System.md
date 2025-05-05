@@ -8,7 +8,7 @@ Using the ARC review system requires some initial setup steps. When visiting the
 
 ### Arc Committee
 
-Members who have the "Arc" role will be listed here. These are members who do not have complete management or admin privileges but are on the Arc committee and need access to this functionality. These members will receive notifications about new Arc requests and updates on existing requests. Managers and admins can opt into notifications as well.
+Members who have the "Arc" role will be listed here. These are members who do not have complete management or admin privileges but are on the Arc committee and need access to this functionality. These members will receive notifications about new Arc requests and updates on existing requests. Managers and admins can opt into notifications as well by checking the box by their name.
 
 ### Guidelines#
 
